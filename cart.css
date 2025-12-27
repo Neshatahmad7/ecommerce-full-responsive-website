@@ -1,0 +1,61 @@
+.cartitems {
+    margin: 20px;
+    min-height: 50vh;
+}
+
+a {
+    margin: 20px;
+}
+
+.grid {
+    display: flex;
+    gap: 20px;
+}
+
+.box,
+.cart-item {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+img {
+    width: 140px;
+    border-radius: 10px;
+
+}
+
+button {
+    background: rgba(46, 125, 50, 1);
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.cart-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.qty button {
+    width: 30px;
+}
+
+.remove {
+    background: crimson;
+    margin-top: 5px;
+}
+
+.remove:hover {
+    background: rgba(220, 20, 60, 0.744);
+}
+
+.go-cart {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.linka {
+    margin: 60px;
+}

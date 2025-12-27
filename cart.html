@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carts</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+
+
+<body>
+    <nav class="navbar">
+
+        <div class="nav-left">
+            <img src="images/logo.png" alt="Logo" class="logo">
+        </div>
+
+
+        <div class="nav-center">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+
+        <div class="nav-right">
+            <div class="icon cart">
+                <a href="cart.html">🛒</a>
+            </div>
+
+
+
+            <div class="hamburger" id="h">
+                ☰
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="m">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <div class="cartitems">
+        <h2>Your Cart 🛒</h2>
+
+        <div id="cart-items"></div>
+        <h3 id="total-price"></h3>
+    </div>
+    <div class="linka">
+        <a href="products.html">⬅ Continue Shopping</a>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h3>About Us</h3>
+                <p>We build responsive and user friendly websites. feel free to contuct us.</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">products</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="contact.html">Help Center</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Services</h3>
+                <ul>
+                    <li>On time</li>
+                    <li>Best quaity</li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a target="_blank" href="https://www.freelancer.com/u/neshatahmad7?sb=t">Freelancer.com</a></li>
+                    <li><a target="_blank" href="https://wa.me/93783408640">WhatsApp</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a target="_blank"
+                            href="https://www.linkedin.com/in/neshat-ahmad-sidiq-bb42763a1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>
+                    </li>
+                    <li><a target="_blank" href="https://github.com/Neshatahmad7">GitHub</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+    <script> const hamburger = document.getElementById("h");
+        const mobileMenu = document.getElementById("m");
+
+        hamburger.addEventListener("click", () => {
+            mobileMenu.classList.toggle("show");
+        });</script>
+
+    <script src="cart.js"></script>
+</body>
+
+</html>

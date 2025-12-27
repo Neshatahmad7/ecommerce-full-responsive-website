@@ -1,0 +1,421 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0px;
+    background-color: rgb(245, 245, 245);
+
+}
+
+.navbar {
+    background-color: rgba(0, 128, 0, 0.712);
+    color: azure;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+
+/* Logo */
+.logo {
+    height: 80px;
+    width: 100px;
+    cursor: pointer;
+    padding-right: 20px;
+}
+
+/* Center menu */
+.nav-center {
+    display: flex;
+    gap: 28px;
+    margin-right: auto;
+}
+
+.nav-center a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    position: relative;
+}
+
+
+/* Right icons */
+.nav-right {
+    margin-right: 20px;
+    padding-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon {
+    position: relative;
+    font-size: 30px;
+    cursor: pointer;
+    transition: transform .2s;
+    padding-right: 20px;
+}
+
+.icon:hover {
+    transform: scale(1.15);
+}
+
+/* Cart badge */
+.badge {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background: red;
+    color: white;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+/* Hamburger */
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Mobile menu */
+.mobile-menu {
+    position: fixed;
+    top: 110px;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+
+    display: none;
+    flex-direction: column;
+    background: rgba(0, 128, 0, 0.621);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+}
+
+.mobile-menu a {
+    padding: 16px;
+    text-decoration: none;
+    color: azure;
+    border-bottom: 1px solid #eee;
+}
+
+/* Responsive */
+@media screen and (max-width: 767px) {
+    .nav-center {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .mobile-menu.show {
+        display: flex;
+    }
+
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .icon {
+        padding-right: 0px;
+        font-size: 20px;
+    }
+}
+
+
+a {
+
+    text-decoration: none;
+    transition: color .3s ease, transform .3s ease;
+    font-size: 1.2em;
+    padding: 20px;
+
+}
+
+a:hover {
+
+    transform: scale(1.05);
+    color: #3b82f6;
+}
+
+
+.first {
+
+    display: flex;
+    background-color: rgba(128, 128, 128, 0.07);
+    font-size: 1.5em;
+    height: 60px;
+    justify-content: center;
+    justify-items: center;
+    padding-top: 20px;
+    color: rgba(7, 49, 89, 0.558);
+
+
+
+}
+
+/* cover */
+
+
+.slider-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider {
+    display: flex;
+
+    width: 100%;
+
+    font-size: 1.2em;
+    height: 80vh;
+    justify-content: center;
+    justify-items: center;
+    padding-bottom: 90px;
+    transition: transform 0.6s ease-in-out;
+    margin: 0px;
+
+
+}
+
+.slide>p {
+    text-align: center;
+}
+
+.slide {
+    flex-shrink: 0;
+
+    padding: 90px;
+    margin: 10px;
+
+}
+
+.slide>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+
+}
+
+@media only screen and (max-width :900px) {
+    .slide {
+        width: 50%
+    }
+}
+
+@media only screen and (max-width:800px) {
+    .slider {
+        height: 60vh;
+    }
+}
+
+@media only screen and (max-width:600px) {
+
+    .about ul li {
+        padding: 10px;
+        font-size: 1em;
+
+
+    }
+
+    .slide {
+        width: 100%;
+    }
+
+
+    .footer {
+        text-align: center;
+        justify-items: center;
+        max-width: 90px;
+
+
+        height: 10px;
+        margin: 10px;
+        font-size: 0.8em;
+        padding-left: 150px;
+        padding-right: 60px;
+
+    }
+
+    .footer>p {
+
+        font-size: 0.9em;
+        padding-right: 80px;
+
+        margin-top: 0px;
+
+
+    }
+
+    .slider {
+        height: 50vh;
+    }
+
+
+}
+
+
+@media only screen and (max-width:400px) {
+
+
+    .footer {
+        justify-self: center;
+        justify-items: center;
+        max-width: 40px;
+
+
+    }
+
+    .footer>p {
+
+        font-size: 0.7em;
+        margin-bottom: 5px;
+    }
+
+    .slider {
+        height: 60vh;
+
+    }
+
+    .about ul li {
+        padding: 10px;
+        font-size: 1em;
+
+
+    }
+
+
+
+
+
+}
+
+
+
+
+/* grid*/
+
+.grid {
+    margin-top: 80px;
+    display: grid;
+    grid-gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    /* color: bisque; */
+    font-family: arial;
+}
+
+.box>img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 10px;
+
+}
+
+.box {
+    background-color: rgba(128, 128, 128, 0.133);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+    transition: transform .3s ease;
+
+}
+
+.box:hover {
+    transform: rotate(2deg) scale(1.03);
+    cursor: pointer;
+}
+
+
+button {
+    border-radius: 5px;
+    background: rgba(46, 125, 50, 1);
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: green;
+}
+
+
+/* footer  */
+
+footer {
+    background: #111;
+    color: #eee;
+    padding: 40px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-box {
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.footer-box h3 {
+    margin-top: 0;
+    color: #00c6ff;
+    font-size: 18px;
+}
+
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-box ul li {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.footer-box ul li a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-box ul li a:hover {
+    color: #00c6ff;
+}
+
+/* Mobile: 1 column, 6 rows */
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(6, auto);
+    }
+}
+
+.about {
+    height: 50vh;
+    margin: 20px;
+    font-family: 'Gill Sans MT', "Calibri", 'Trebuchet MS', sans-serif;
+}
+
+.about ul li {
+    padding: 10px;
+    font-size: 1em;
+
+}
+
+.about ul {
+    list-style-type: none;
+}
