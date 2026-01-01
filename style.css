@@ -416,6 +416,16 @@ footer {
 
 }
 
+.about ul li a {
+    color: rgba(0, 0, 255, 0.664);
+    transition: transform .2s;
+}
+
+.about ul li a:hover {
+    color: rgb(0, 0, 255);
+
+}
+
 .about ul {
     list-style-type: none;
 }
